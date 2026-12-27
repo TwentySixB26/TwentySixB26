@@ -2,7 +2,7 @@
 
 # 💫 Hi there, I'm Bayu!
   
-🎓 **Student & Aspiring Developer** | 🔵 **Chelsea FC Fanatic** | 🌿 **Flora & Fauna Enthusiast**
+🎓 **Aspiring Developer** | 🔵 **Chelsea FC Fanatic** | 🌿 **Flora & Fauna Enthusiast**
 
 ---
 
